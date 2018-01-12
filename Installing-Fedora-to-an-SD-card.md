@@ -5,7 +5,7 @@ Depending on the version/variant you choose, the filename might be different; we
 ### 2. Write the image to the SD card
 Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correctly identified your SD card!) the image downloaded in the previous step can be written to the SD card as follows:
 ```bash
-# xzcat Fedora-Minimal-armhfp-27-1.6-sda.raw.xz | sudo dd status=progress bs=4M of=/dev/mmcblk0 oflag=sync
+# xzcat Fedora-Minimal-armhfp-27-1.6-sda.raw.xz | dd status=progress bs=4M of=/dev/mmcblk0 oflag=sync
 ```
 
 ### 3. Resize root partition

@@ -1,5 +1,5 @@
 ### 1. Obtain an image
-Download the official image from [Fedora's website](https://arm.fedoraproject.org/).
+Download the official image from [Fedora's ARM website](https://arm.fedoraproject.org/).
 Depending on the version/variant you choose, the filename might be different; we assume here that it is `Fedora-Minimal-armhfp-27-1.6-sda.raw.xz` (minimal server image).
 
 ### 2. Write the image to the SD card

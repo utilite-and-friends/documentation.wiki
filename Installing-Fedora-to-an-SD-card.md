@@ -12,7 +12,7 @@ Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correct
 Resizing the fourth partition (i.e. /dev/mmcblk0p4) and the filesystem **is imported**. Otherwise, Fedora's setup routine might get stuck because it runs out of space. Use your favorite tool(s) for this task, for example, `cfdisk` + `resize2fs` or `gparted`.
 
 ### 4. Install a bootloader
-Follow the How-To [Installing Das U-Boot to an SD card] to install (and optionally to compile) U-Boot to the SD card.
+Follow the How-To [[Installing Das U-Boot to an SD card]] to install (and optionally to compile) U-Boot to the SD card.
 Make sure that the U-Boot you install, **doesn't access the environment on the internal SPI-flash** (you may choose the precompiled binaries).
 
 ### 5. First boot

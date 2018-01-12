@@ -8,7 +8,7 @@ $ git checkout utilite/v2018.01
 *Note: upstreaming of the Utilite specific patches is in progress; thus, the repository will be changed to the mainline repository in a not so distant future.*
 
 ### 2. Configure Das U-Boot
-Das U-Boot ships with a default configuration for the cm-fx6 module that powers the Utilite:
+Thankfully, Das U-Boot ships with a default configuration for the cm-fx6 module that powers the Utilite:
 ```bash
 $ make cm_fx6_defconfig
 ```

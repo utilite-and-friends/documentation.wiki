@@ -1,15 +1,15 @@
 ### 1. Obtain an image
 Download the official image from [Fedora's website](https://arm.fedoraproject.org/).
-Depending on the version/variant you choose the filename might be different, we assume here that it is `Fedora-Minimal-armhfp-27-1.6-sda.raw.xz` (minimal server image).
+Depending on the version/variant you choose, the filename might be different; we assume here that it is `Fedora-Minimal-armhfp-27-1.6-sda.raw.xz` (minimal server image).
 
 ### 2. Write the image to the SD card
-Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correctly identified your SD card) the image downloaded in the previous can be written to the SD card as follows:
+Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correctly identified your SD card!) the image downloaded in the previous step can be written to the SD card as follows:
 ```bash
 # xzcat Fedora-Minimal-armhfp-27-1.6-sda.raw.xz | sudo dd status=progress bs=4M of=/dev/mmcblk0 oflag=sync
 ```
 
 ### 3. Resize root partition
-Resizing the fourth partition (i.e. /dev/mmcblk0p4) and the filesystem is imported. Otherwise, Fedora's setup routine might get stuck because it runs out of space. You can use any tool, for example, `gparted`.
+Resizing the fourth partition (i.e. /dev/mmcblk0p4) and the filesystem **is imported**. Otherwise, Fedora's setup routine might get stuck because it runs out of space. Use your favorite tool(s) for this task, for example, `cfdisk` + `resize2fs` or `gparted`.
 
 ### 4. Install a bootloader
 Follow the How-To [Installing Das U-Boot to an SD card] to install (and optionally to compile) U-Boot to the SD card.

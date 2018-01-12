@@ -8,7 +8,7 @@ Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correct
 # xzcat Fedora-Minimal-armhfp-27-1.6-sda.raw.xz | dd status=progress bs=4M of=/dev/mmcblk0 oflag=sync
 ```
 
-### 3. Resize root partition
+### 3. Resize the root partition
 Resizing the fourth partition (i.e. /dev/mmcblk0p4) and the filesystem **is imported**. Otherwise, Fedora's setup routine might get stuck because it runs out of space. Use your favorite tool(s) for this task, for example, `cfdisk` + `resize2fs` or `gparted`.
 
 ### 4. Install a bootloader

@@ -16,7 +16,7 @@ $ make cm_fx6_defconfig
 #### Optional: Disable storage of the environment
 By default U-Boot will read the environment stored on the Utilite's internal SPI-flash and then executes the boot command of the loaded environment. In some situations you might want to create an SD card that works independently of the internal SPI-flash. For instance, ...
 * ... because the internal environment has been screwed up/fails to boot and has to be repaired, or
-* ... because you want to try out a new version of Das U-Boot or your future favorite distriubtion without changing your default installation.
+* ... because you want to try out a new version of Das U-Boot or your future favorite distribution without changing your default installation.
 In these cases you can disable the storage by starting the configuration interface via
 ```bash
 $ make menuconfig

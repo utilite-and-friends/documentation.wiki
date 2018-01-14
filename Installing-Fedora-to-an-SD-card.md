@@ -3,7 +3,7 @@ Download the official image from [Fedora's ARM website](https://arm.fedoraprojec
 Depending on the version/variant you choose, the filename might be different; we assume here that it is `Fedora-Minimal-armhfp-27-1.6-sda.raw.xz` (minimal server image).
 
 ### 2. Write the image to the SD card
-Assuming your Sd card is represented by /dev/mmcblk0 (make sure that you correctly identified your SD card!) the image downloaded in the previous step can be written to the SD card as follows:
+Assuming your SD card is represented by /dev/mmcblk0 (make sure that you correctly identified your SD card!) the image downloaded in the previous step can be written to the SD card as follows:
 ```bash
 # xzcat Fedora-Minimal-armhfp-27-1.6-sda.raw.xz | dd status=progress bs=4M of=/dev/mmcblk0 oflag=sync
 ```
@@ -30,7 +30,7 @@ You can verify with
 ```bash
 # cat /proc/mtd
 ```
-whether you can probably access the SPI-flash. The output should look similar to
+whether you can access the SPI-flash. The output should look similar to
 ```bash
 dev:    size   erasesize  name
 mtd0: 000c0000 00001000 "uboot"

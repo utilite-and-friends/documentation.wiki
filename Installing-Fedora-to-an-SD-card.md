@@ -1,5 +1,5 @@
 ### 1. Obtain an image
-Download the official image from [Fedora's ARM website](https://arm.fedoraproject.org/).
+Download an official image from [Fedora's ARM website](https://arm.fedoraproject.org/).
 Depending on the version/variant you choose, the filename might be different; we assume here that it is `Fedora-Minimal-armhfp-27-1.6-sda.raw.xz` (minimal server image).
 
 ### 2. Write the image to the SD card
@@ -16,13 +16,13 @@ Follow the How-To [[Installing Das U-Boot to an SD card]] to install (and option
 Make sure that the U-Boot you install, **doesn't access the environment on the internal SPI-flash** (you may choose the precompiled binaries).
 
 ### 5. First boot
-The first boot might take a while (SSH key generation etc.). You may need access to an console, i.e. via HDMI/USB keyboard or serial, to answer a few questions of Fedora's setup routine.
+The first boot might take a while (SSH key generation etc.). You may need to access a console, i.e. via HDMI/USB keyboard or serial, to answer a few questions of Fedora's setup routine.
 
 ### 6. Optional: Enable WiFi
 *TODO*
 
 ### 7. Optional: Access the internal SPI-flash
-Fedora doesn't load the required kernel modules automatically. To access the SPI flash you have to manually load the modules:
+Fedora doesn't load the required kernel modules automatically. To access the SPI flash you have to load the kernel  modules manually:
 ```bash
 # modprobe ofpart m25p80
 ```
